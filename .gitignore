@@ -1,0 +1,13 @@
+.venv/
+frontend/node_modules/
+frontend/dist/
+backend/__pycache__/
+backend/app/**/__pycache__/
+backend/tests/__pycache__/
+*.db
+*.pyc
+.env
+frontend/.env
+backend/.env
+.claude/
+zz_test_file.txt
